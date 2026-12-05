@@ -164,9 +164,9 @@ anything specific to that tool there; the core stays untouched.
 
 ## What is not included
 
-- **Plugins.** `settings.template.json` lists plugins (ruby-lsp, superpowers, ponytail,
-  claude-mem, claude-mem-cowork) and their marketplaces, and Claude Code installs them from
-  there. Their code is never copied into this repository.
+- **Plugins.** `settings.template.json` lists plugins (ruby-lsp, superpowers, ponytail) and
+  their marketplaces, and Claude Code installs them from there. Their code is never copied
+  into this repository.
 - **Secrets and credentials.** No tokens, no headers with values, no account
   identifiers. Templates use `${VARIABLE}` placeholders.
 - **Personal state.** Session history, memory databases and `~/.claude.json` are not part
