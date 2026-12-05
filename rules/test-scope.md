@@ -29,6 +29,17 @@ Decide what deserves a test before writing one; how each test reads is in `test-
 If you cannot state the rule behind an edge case in a single sentence, it is not worth a test.
 One solid test of the main flow beats a pile of nil and type checks.
 
+## Two places that need more than one test
+
+These are resolution and safety logic, not configuration, so each case below is a business
+rule.
+
+- A value that can come from several places in order (project, user home, environment): test
+  each pair that can conflict and show the higher one winning. Testing every source on its
+  own does not prove the order.
+- When a guard retreats to its safe answer because input is unreadable or malformed, give
+  each such branch a test of its own.
+
 ## What not to test
 
 - What the framework or ORM already guarantees (presence validators, callbacks firing).

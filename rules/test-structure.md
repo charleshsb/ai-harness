@@ -39,6 +39,11 @@ Applies to any test, whether it was written first or later. Which tests exist is
 - A regression test for an exception that was removed also asserts the outcome: the result
   exists and is right. A bare `not_to raise_error` is satisfied even if the fix now returns
   `nil`.
+- A regression test must go red when its fix is undone, so revert the fix once and watch.
+  It reproduces the failing path and checks the result that the fix brings back. Counting
+  calls that happen the same way with or without the fix protects nothing.
+- A test claiming that something did not change also shows that the action ran (an exit
+  status, a marker it leaves). Otherwise a crash before the first step passes too.
 
 ## Conditions and outcome
 

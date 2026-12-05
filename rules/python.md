@@ -34,6 +34,9 @@ What is particular to Python, layered on top of `clean`.
   bare `*`: `def move(*, origin, target, count)`.
 - A default such as `[]`, `{}` or `set()` is created once, when the `def` runs, and then
   shared by every call. Default to `None` and create the value inside the body.
+- Do not pass a costly or noisy fallback as an argument. In
+  `get_mode(session, default=read_config())` the file is read on every call, even when
+  `session` already has the answer. Compute the fallback in the branch that needs it.
 
 ## Truthiness
 

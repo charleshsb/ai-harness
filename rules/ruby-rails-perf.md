@@ -28,6 +28,9 @@ ranking such problems in a diff, see the performance pass of the `review` skill;
 
 - Large tables are walked with `find_each` or `in_batches`, never `all.each`.
 - Big files are streamed. Do not load a whole file to read it line by line.
+- Binary artifacts follow the same logic: do not keep `File.binread` results in strings or
+  arrays for a later zip or upload step. Hand over the path and stream the bytes
+  (`IO.copy_stream`).
 
 ## Indexes
 
