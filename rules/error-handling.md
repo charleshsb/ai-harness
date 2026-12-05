@@ -30,6 +30,9 @@ purpose, or passed up to someone who can.
 - Put the irreversible step last. Run every local, repeatable build and check first, then
   the outside write (creating a remote repository, charging a card, sending a notification),
   so a later local failure cannot leave a stray remote object behind.
+- Put a time limit on everything that goes over the network: HTTP clients, sockets, and
+  child processes that reach a server (`git fetch`, `curl`). A call that hangs never fails,
+  so no error handling ever gets to run.
 
 ## Categories
 

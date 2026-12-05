@@ -37,6 +37,9 @@ the security pass of the `review` skill.
 - Logout invalidates the session or token server-side.
 - Passwords are hashed with a slow algorithm (bcrypt, argon2). Repeated failures are
   throttled.
+- A guard or a permission setting fails closed. State that is missing, unreadable,
+  malformed, evicted or unrecognised never turns into the permissive answer, and trimming a
+  list or cache to its size limit must keep every explicit restriction.
 
 ## Secrets
 

@@ -27,9 +27,12 @@ without explaining it leaves the defect in place and hides it.
   inspect the process. A pretty-printed view, a serializer's output or a single log line is
   one rendering of the state. If a field is missing from it, that says nothing about the
   field.
-- Filtered or cut-off output (`grep`, `head`) cannot show that something is absent or that
-  two things are equal, here or in another codebase. Write "not seen in this output", not
-  "does not exist".
+- Filtered or cut-off output (`grep`, `head`, a search that failed, only the files you
+  happened to open) cannot show that something is absent or that two things are equal. This
+  holds for any statement about code, in this repository or another, not only while
+  debugging. Before writing "nothing calls it" or "there is no cleanup", work out which
+  search would turn it up, run that one, and say which it was. Otherwise call the claim
+  unverified.
 - Before saying what production runs, or comparing behavior before and after a change, find
   out which code is deployed and when the change went live. Merging does not deploy, and an
   older diff may not be what runs today.

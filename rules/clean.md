@@ -53,6 +53,9 @@ bottom. Do not reorder an untouched file just to satisfy this.
 - Keep business decisions apart from I/O, persistence, transport and formatting.
 - Duplicated in two places: extract and name. Similar in three: consider an abstraction, but
   only if it is easier to follow than the repetition.
+- Sometimes a copy is kept on purpose (a hook that must start fast, say). Then a test feeds
+  both versions the same cases and expects identical results, so that neither can change
+  without the other.
 
 ## Comments
 
