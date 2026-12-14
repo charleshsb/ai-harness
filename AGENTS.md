@@ -20,6 +20,21 @@ so I can look again. Stage only at commit time, after the go, and only the files
 commit. Before committing, check `git diff --cached --name-only`: a file I staged while
 reviewing may belong to a different commit.
 
+## Tickets and pull requests describe the change
+
+- Write only what changes. A sentence such as "this endpoint stays as it is" makes readers
+  wonder why it was mentioned; leave unchanged things out, and keep that trace in working
+  notes if it matters.
+- Leave out transient state, such as the version currently deployed on a test environment.
+  It goes stale with the next deploy and forces an edit each time; give it in the reply
+  instead.
+
+## Take conventions from me, not from recent examples
+
+Where something goes (which project a ticket is filed in, which fields it gets) follows the
+convention I set. Do not infer it from the last few items you happened to see elsewhere;
+when no convention is known, ask.
+
 ## Spec wording
 
 - Put the conditions in a `context "when ..."` block (or the equivalent in other

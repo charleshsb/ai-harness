@@ -36,6 +36,10 @@ without explaining it leaves the defect in place and hides it.
 - Before saying what production runs, or comparing behavior before and after a change, find
   out which code is deployed and when the change went live. Merging does not deploy, and an
   older diff may not be what runs today.
+- Before removing something because it is unused, measure its usage again right before the
+  removal: figures written in a request age, in either direction. A zero counts only if the
+  same query, pointed at something known to be in use, returns a result; otherwise the zero
+  may come from a broken query.
 - When the diagnosis sorts things into classes (real incident or routine restart, genuine or
   generated traffic), give the observable test that separates them. Without one, the label is
   an opinion nobody can check.
