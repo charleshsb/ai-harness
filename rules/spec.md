@@ -78,6 +78,11 @@ For requirement-driven work, each requirement is either addressed, referenced pr
 deferred as an open decision, or explicitly excluded, with the reason written down. Do not drop, soften or
 reinterpret one. For free-form work, keep the stated intent and add no requirements.
 
+A request that names only part of a set does not narrow a rule that covers the whole set.
+When a contract gets a new version, every older variant is retired the way the rule says,
+including the ones the request forgot to list. Treat the list as incomplete, not as an
+exception.
+
 ## Before calling it done
 
 Check: scope and non-goals are clear; every requirement is covered; behavior, contracts,
